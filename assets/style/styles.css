@@ -77,3 +77,20 @@ header h1 {
 .recipe-card li {
   margin-bottom: 6px;
 }
+.like-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff7f50;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.like-btn:hover {
+  background-color: #ff5722;
+  transform: scale(1.05);
+}

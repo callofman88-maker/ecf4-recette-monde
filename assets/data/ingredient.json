@@ -1,0 +1,250 @@
+{
+  "ingredients": [
+    {
+      "name": "Ail"
+    },
+    {
+      "name": "Ananas"
+    },
+    {
+      "name": "Basilic"
+    },
+    {
+      "name": "Beurre"
+    },
+    {
+      "name": "Beurre salé"
+    },
+    {
+      "name": "Cacao en poudre"
+    },
+    {
+      "name": "Carotte"
+    },
+    {
+      "name": "Chocolat au lait"
+    },
+    {
+      "name": "Chocolat noir"
+    },
+    {
+      "name": "Chocolat noir en pépites"
+    },
+    {
+      "name": "Citron"
+    },
+    {
+      "name": "Citron vert"
+    },
+    {
+      "name": "Concombre"
+    },
+    {
+      "name": "Coulis de tomate"
+    },
+    {
+      "name": "Crème fraîche"
+    },
+    {
+      "name": "Crème de coco"
+    },
+    {
+      "name": "Eau"
+    },
+    {
+      "name": "Échalote"
+    },
+    {
+      "name": "Farine"
+    },
+    {
+      "name": "Fraise"
+    },
+    {
+      "name": "Fromage à raclette"
+    },
+    {
+      "name": "Fromage de chèvre"
+    },
+    {
+      "name": "Glaçons"
+    },
+    {
+      "name": "Glace à la vanille"
+    },
+    {
+      "name": "Gruyère râpé"
+    },
+    {
+      "name": "Huile d'olive"
+    },
+    {
+      "name": "Jambon de parme"
+    },
+    {
+      "name": "Jambon fumé"
+    },
+    {
+      "name": "Jus de citron"
+    },
+    {
+      "name": "Kiwi"
+    },
+    {
+      "name": "Lardons"
+    },
+    {
+      "name": "Lait"
+    },
+    {
+      "name": "Lait de coco"
+    },
+    {
+      "name": "Macaronis"
+    },
+    {
+      "name": "Maïs"
+    },
+    {
+      "name": "Mâche"
+    },
+    {
+      "name": "Mayonnaise"
+    },
+    {
+      "name": "Menthe"
+    },
+    {
+      "name": "Mozzarella"
+    },
+    {
+      "name": "Moutarde de Dijon"
+    },
+    {
+      "name": "Noix"
+    },
+    {
+      "name": "Oeuf"
+    },
+    {
+      "name": "Olives"
+    },
+    {
+      "name": "Oignon"
+    },
+    {
+      "name": "Oseille"
+    },
+    {
+      "name": "Paprika"
+    },
+    {
+      "name": "Parmesan"
+    },
+    {
+      "name": "Pastèque"
+    },
+    {
+      "name": "Pâte brisée"
+    },
+    {
+      "name": "Pâte feuilletée"
+    },
+    {
+      "name": "Pâte sablée"
+    },
+    {
+      "name": "Pennes"
+    },
+    {
+      "name": "Pois chiches"
+    },
+    {
+      "name": "Pois Cassé"
+    },
+    {
+      "name": "Poisson"
+    },
+    {
+      "name": "Poireau"
+    },
+    {
+      "name": "Poivron rouge"
+    },
+    {
+      "name": "Pomme"
+    },
+    {
+      "name": "Pommes de terre"
+    },
+    {
+      "name": "Poulet"
+    },
+    {
+      "name": "Rhubarbe"
+    },
+    {
+      "name": "Riz blanc"
+    },
+    {
+      "name": "Roblochon"
+    },
+    {
+      "name": "Salade Verte"
+    },
+    {
+      "name": "Saucisse bretonne ou de toulouse"
+    },
+    {
+      "name": "Spaghettis"
+    },
+    {
+      "name": "Sucre"
+    },
+    {
+      "name": "Sucre en poudre"
+    },
+    {
+      "name": "Sucre glace"
+    },
+    {
+      "name": "Sucre vanillé"
+    },
+    {
+      "name": "Tagliatelles"
+    },
+    {
+      "name": "Thon en miettes"
+    },
+    {
+      "name": "Thon rouge (ou blanc)"
+    },
+    {
+      "name": "Tomate"
+    },
+    {
+      "name": "Tomates cerises"
+    },
+    {
+      "name": "Vermicelles"
+    },
+    {
+      "name": "Viande hachée 1% de matière grasse"
+    },
+    {
+      "name": "Vinaigre Balsamic"
+    },
+    {
+      "name": "Vinaigre de cidre"
+    },
+    {
+      "name": "Vinaigrette"
+    },
+    {
+      "name": "Vin blanc sec"
+    },
+    {
+      "name": "Vin rouge"
+    }
+  ]
+}
